@@ -47,10 +47,10 @@ arr3 = arr1.copy()
 
 # Ordenamiento Burbuja
 inicio = time.perf_counter()
-resultado_ordenaniemot_burbuja = ordenamiento_burbuja(arr1)
+resultado_ordenamiento_burbuja = ordenamiento_burbuja(arr1)
 fin = time.perf_counter()
 
-print(f"Tiempo de ordenamiento burbuja: {fin - inicio} segundos, Resultado: {resultado_ordenaniemot_burbuja}")
+print(f"Tiempo de ordenamiento burbuja: {fin - inicio} segundos, Resultado: {resultado_ordenamiento_burbuja}")
 
 
 # Ordenamiento mezcla
